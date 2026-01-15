@@ -37,7 +37,7 @@
     "@escape.tech/graphql-armor-block-field-suggestions": "3.0.0",
     "@escape.tech/graphql-armor-cost-limit": "2.4.2",
     "@escape.tech/graphql-armor-max-aliases": "2.6.1",
-    "@escape.tech/graphql-armor-max-depth": "2.4.0",
+    "@escape.tech/graphql-armor-max-depth": "2.4.2",
     "@escape.tech/graphql-armor-max-directives": "2.3.0",
     "@escape.tech/graphql-armor-max-tokens": "2.5.0",
     "graphql": "^16.10.0"
